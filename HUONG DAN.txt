@@ -1,0 +1,12 @@
+
+HƯỚNG DẪN CHẠY CHƯƠNG TRÌNH OPENGL VỚI DEV-CPP 5.7.1
+
+1. Tải file Dev-Cpp 5.7.1.rar về và giải nén vào ổ đĩa C:
+2. Chạy file C:\Dev-Cpp 5.7.1\devcppPortable.exe để mở trình Dev-Cpp
+3. Chọn menu [File]/[Open] => Vào thư mục BaiTapDHMT, mở file GLProject01.dev
+4. Chọn menu [Execute]/[Rebuild All], Sau đó chọn Compile & Run để chạy chương trình 
+5. Không nên mở cùng lúc 02 file có chứa hàm main(), 
+6. Không chú thích tiếng Việt trong chương trình, không đặt tên file/thư mục tiếng Việt
+6. Sao chép các file GLProject01.dev để tạo các Project OpenGL mới.
+
+=======================================================
